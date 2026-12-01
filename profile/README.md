@@ -22,7 +22,7 @@
 
 | Project | What it does |
 | --- | --- |
-| [langmail-mcp](https://github.com/langmail/langmail-mcp) | An MCP server that gives your AI agent the mail, calendar and contacts of your own JMAP mailbox. |
+| [langmail-mcp](https://github.com/langmail/langmail-mcp) | An MCP server that gives your AI agent the mail, calendar and contacts of your own JMAP mailbox (Stalwart, Fastmail, etc.). |
 | [caldav-mcp](https://github.com/langmail/caldav-mcp) | An MCP server that gives your AI agent the events and tasks of any CalDAV calendar. |
 | [carddav-mcp](https://github.com/langmail/carddav-mcp) | An MCP server that gives your AI agent the contacts of any CardDAV address book. |
 | [imap-mcp](https://github.com/langmail/imap-mcp) | An MCP server that lets your AI agent save email drafts to any IMAP mailbox. |
