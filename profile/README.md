@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <b>Email, calendar and contacts for the way they're handled now: by agents. Open protocols.</b>
+  <b>Open source tools to access your mail, appointments, contacts and files from your own agent.</b>
 </p>
 
 <p align="center">
