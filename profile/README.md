@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <b>Open source tools to access your mail, appointments, contacts and files from your own agent.</b>
+  <b>Open source tools to access your mail, calendar, contacts and files from your own agent.</b>
 </p>
 
 <p align="center">
