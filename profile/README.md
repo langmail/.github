@@ -20,6 +20,8 @@
   <a href="https://docs.langmail.me">Docs</a>
 </p>
 
+<div align="center">
+
 | Project | Protocols | What it covers |
 | --- | --- | --- |
 | [langmail-mcp](https://github.com/langmail/langmail-mcp) | JMAP, CalDAV | Mail, Calendar and Contacts |
@@ -28,3 +30,5 @@
 | [imap-mcp](https://github.com/langmail/imap-mcp) | IMAP | Mail |
 | [langmail](https://github.com/langmail/langmail) | MIME | Raw email as clean Markdown for LLMs |
 | [skills](https://github.com/langmail/skills) | – | Agent skills for Mail and Calendar |
+
+</div>
