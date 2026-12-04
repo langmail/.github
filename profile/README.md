@@ -22,13 +22,13 @@
 
 <div align="center">
 
-| Project | Protocols | What it covers |
-| --- | --- | --- |
-| [langmail-mcp](https://github.com/langmail/langmail-mcp) | JMAP, CalDAV | Mail, Calendar and Contacts |
-| [caldav-mcp](https://github.com/langmail/caldav-mcp) | CalDAV | Calendar and Tasks |
-| [carddav-mcp](https://github.com/langmail/carddav-mcp) | CardDAV | Contacts |
-| [imap-mcp](https://github.com/langmail/imap-mcp) | IMAP | Mail |
-| [langmail](https://github.com/langmail/langmail) | MIME | Raw email as clean Markdown for LLMs |
-| [skills](https://github.com/langmail/skills) | – | Agent skills for Mail and Calendar |
+| Project | Protocols | What it covers | Glama |
+| --- | --- | --- | --- |
+| [langmail-mcp](https://github.com/langmail/langmail-mcp) | JMAP, CalDAV | Mail, Calendar and Contacts | [![langmail-mcp on Glama](https://glama.ai/mcp/servers/langmail/langmail-mcp/badges/score.svg)](https://glama.ai/mcp/servers/langmail/langmail-mcp) |
+| [caldav-mcp](https://github.com/langmail/caldav-mcp) | CalDAV | Calendar and Tasks | [![caldav-mcp on Glama](https://glama.ai/mcp/servers/langmail/caldav-mcp/badges/score.svg)](https://glama.ai/mcp/servers/langmail/caldav-mcp) |
+| [carddav-mcp](https://github.com/langmail/carddav-mcp) | CardDAV | Contacts | [![carddav-mcp on Glama](https://glama.ai/mcp/servers/langmail/carddav-mcp/badges/score.svg)](https://glama.ai/mcp/servers/langmail/carddav-mcp) |
+| [imap-mcp](https://github.com/langmail/imap-mcp) | IMAP | Mail | [![imap-mcp on Glama](https://glama.ai/mcp/servers/langmail/imap-mcp/badges/score.svg)](https://glama.ai/mcp/servers/langmail/imap-mcp) |
+| [langmail](https://github.com/langmail/langmail) | MIME | Raw email as clean Markdown for LLMs | – |
+| [skills](https://github.com/langmail/skills) | – | Agent skills for Mail and Calendar | – |
 
 </div>
