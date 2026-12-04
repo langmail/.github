@@ -20,7 +20,7 @@
   <a href="https://docs.langmail.me">Docs</a>
 </p>
 
-| Project | Protocol | What it covers |
+| Project | Protocols | What it covers |
 | --- | --- | --- |
 | [langmail-mcp](https://github.com/langmail/langmail-mcp) | JMAP, CalDAV | Mail, Calendar and Contacts |
 | [caldav-mcp](https://github.com/langmail/caldav-mcp) | CalDAV | Calendar and Tasks |
