@@ -20,11 +20,11 @@
   <a href="https://docs.langmail.me">Docs</a>
 </p>
 
-| Project | What it does |
-| --- | --- |
-| [langmail-mcp](https://github.com/langmail/langmail-mcp) | An MCP server that gives your AI agent the mail, calendar and contacts of your own JMAP mailbox (Stalwart, Fastmail, etc.). |
-| [caldav-mcp](https://github.com/langmail/caldav-mcp) | An MCP server that gives your AI agent the events and tasks of any CalDAV calendar. |
-| [carddav-mcp](https://github.com/langmail/carddav-mcp) | An MCP server that gives your AI agent the contacts of any CardDAV address book. |
-| [imap-mcp](https://github.com/langmail/imap-mcp) | An MCP server that lets your AI agent save email drafts to any IMAP mailbox. |
-| [langmail](https://github.com/langmail/langmail) | Turns raw email into clean Markdown for LLMs, in Rust with Node.js and Python bindings. |
-| [skills](https://github.com/langmail/skills) | Agent skills for handling email and calendar in Langmail. |
+| Project | Protocol | What it does |
+| --- | --- | --- |
+| [langmail-mcp](https://github.com/langmail/langmail-mcp) | JMAP, CalDAV, CardDAV | An MCP server that gives your AI agent the mail, calendar and contacts of your own JMAP mailbox (Stalwart, Fastmail, etc.). |
+| [caldav-mcp](https://github.com/langmail/caldav-mcp) | CalDAV | An MCP server that gives your AI agent the events and tasks of any CalDAV calendar. |
+| [carddav-mcp](https://github.com/langmail/carddav-mcp) | CardDAV | An MCP server that gives your AI agent the contacts of any CardDAV address book. |
+| [imap-mcp](https://github.com/langmail/imap-mcp) | IMAP | An MCP server that lets your AI agent save email drafts to any IMAP mailbox. |
+| [langmail](https://github.com/langmail/langmail) | MIME | Turns raw email into clean Markdown for LLMs, in Rust with Node.js and Python bindings. |
+| [skills](https://github.com/langmail/skills) | – | Agent skills for handling email and calendar in Langmail. |
